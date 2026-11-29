@@ -1,0 +1,8 @@
+.DS_Store
+
+# Private working notes: never published
+job-search/
+LinkedIn.md
+
+# Copied in from ../Resume.pdf at deploy time
+site/Resume.pdf
