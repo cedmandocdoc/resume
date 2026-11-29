@@ -143,9 +143,8 @@ img { display: block; max-width: 100%; }
 }
 .inline-link:hover { color: var(--accent-text); border-bottom-color: var(--accent); }
 
-.likhara-mark { width: 22px; height: 16px; flex: none; }
-.likhara-mark .mark-body { fill: currentColor; }
-.likhara-mark .mark-accent { fill: var(--accent); }
+/* The official Likhara mark: all accent orange (white over an inverted band). */
+.likhara-mark { width: 22px; height: 16px; flex: none; fill: var(--accent); }
 
 .mono-links { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 24px; margin: 0; padding: 0; }
 .mono-links a {
