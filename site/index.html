@@ -4,25 +4,25 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cedrick Mandocdoc · Senior Applied AI Engineer</title>
-  <meta name="description" content="Cedrick Mandocdoc builds AI features into real web and mobile apps and ships them: RAG tutors, speech AI, guarded agents. 9+ years with React, React Native, and Node.js.">
+  <meta name="description" content="Cedrick Mandocdoc builds AI features into real web and mobile apps and ships them: RAG tutors, speech AI, guarded agents. 9+ years with React, React Native, and Node.js. Founder of Likhara.">
   <link rel="canonical" href="https://cedmandocdoc.github.io/resume/">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://cedmandocdoc.github.io/resume/">
   <meta property="og:title" content="Cedrick Mandocdoc · Senior Applied AI Engineer">
-  <meta property="og:description" content="I build AI features into real web and mobile apps, then ship them. RAG, speech AI, agents, React Native.">
+  <meta property="og:description" content="I build AI features into apps people actually use, and then I ship them. RAG, speech AI, agents, React Native.">
   <meta property="og:image" content="https://cedmandocdoc.github.io/resume/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
-  <meta name="theme-color" content="#FFF7EC" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#16141B" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0A0A0A" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="styles.css">
 
   <script>
@@ -38,6 +38,7 @@
     "name": "Cedrick Mandocdoc",
     "jobTitle": "Senior Applied AI Engineer",
     "url": "https://cedmandocdoc.github.io/resume/",
+    "image": "https://cedmandocdoc.github.io/resume/assets/cedrick.jpg",
     "sameAs": [
       "https://github.com/cedmandocdoc",
       "https://www.linkedin.com/in/cedrick-mandocdoc-480550107/",
@@ -47,29 +48,24 @@
   </script>
 </head>
 <body>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="plane" viewBox="0 0 24 24">
-      <path fill="currentColor" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
-    </symbol>
-  </svg>
-
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="nav">
     <div class="wrap nav-inner">
-      <a class="logo" href="#top" aria-label="Cedrick Mandocdoc, back to top">
-        <span class="logo-mark" aria-hidden="true">C</span>
-        <span class="logo-text" aria-hidden="true">cedrick<span class="logo-dot">.</span></span>
-      </a>
+      <a class="brand" href="#top" aria-label="Cedrick Mandocdoc, back to top">Cedrick Mandocdoc<span class="brand-dot" aria-hidden="true"></span></a>
       <nav class="nav-links" aria-label="Sections">
         <a href="#projects">Projects</a>
-        <a href="#log">Flight log</a>
+        <a href="#work">Experience</a>
+        <a href="#quests">Side quests</a>
         <a href="#toolbox">Toolbox</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="nav-actions">
-        <button class="icon-btn" id="term-open" type="button" hidden aria-label="Open the terminal" title="Open the terminal (press `)"><span aria-hidden="true">&gt;_</span></button>
-        <button class="icon-btn" id="theme-toggle" type="button" hidden aria-label="Switch to dark mode" title="Switch to dark mode">🌙</button>
+        <button class="pill-btn mono" type="button" data-open-term hidden aria-label="Open the terminal" title="Open the terminal (press `)">&gt;_</button>
+        <button class="pill-btn" id="theme-toggle" type="button" hidden aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+        </button>
       </div>
     </div>
   </header>
@@ -78,117 +74,81 @@
     <!-- Hero -->
     <section class="hero wrap" id="top">
       <div class="hero-copy">
-        <p class="pill"><span class="pulse" aria-hidden="true"></span>Open to contract &amp; part-time work</p>
-        <h1>Hey, I'm Cedrick <span class="wave" aria-hidden="true">👋</span></h1>
-        <p class="tagline">I build AI features into apps people actually use, <span class="hl">and then I ship them</span> to web, iOS, and Android.</p>
+        <p class="eyebrow status"><span class="status-dot" aria-hidden="true"></span>Open to contract &amp; part-time work</p>
+        <h1>Hey, I'm Cedrick<span class="accent">.</span></h1>
+        <p class="tagline">I build AI features into apps people actually use, <span class="swipe">and then I ship them</span> to web, iOS, and Android.</p>
         <p class="lately">
-          <span class="lately-label">Lately:</span>
-          <span class="typer" id="typer" aria-hidden="true">teaching an AI to talk like air traffic control.</span>
-          <span class="sr-only">teaching an AI to talk like air traffic control, grounding a tutor in flight-school lessons, and letting coding agents take apps from PRD to production.</span>
+          <span class="lately-label">Lately →</span>
+          <span class="typer" id="typer" aria-hidden="true">letting coding agents take apps from PRD to production</span><span class="cursor" aria-hidden="true"></span>
+          <span class="sr-only">letting coding agents take apps from PRD to production, building an AI assistant that asks before it acts, and grounding a tutor in a school's own lessons.</span>
         </p>
-        <p class="intro">Senior applied AI engineer with 9+ years shipping web and mobile products for teams in Singapore, Australia, and the US. I run <a class="squiggle" href="https://likhara.com">Likhara</a>, my own product studio in the Philippines, and I made <a class="squiggle" href="https://github.com/cedmandocdoc/awesome-skills">awesome-skills</a>, an open-source toolkit for coding agents.</p>
+        <p class="intro">Senior applied AI engineer, 9+ years shipping web and mobile products for teams in Singapore, Australia, and the US. Founder of
+          <a class="inline-link" href="https://likhara.com"><svg class="likhara-mark" viewBox="-70 -50 140 100" aria-hidden="true"><path class="mark-body" d="M5 0 37.5 -32.5 50 -20 30 0 50 20 37.5 32.5ZM-0 -5 32.5 -37.5 20 -50 -0 -30 -20 -50 -32.5 -37.5ZM-0 5 -32.5 37.5 -20 50 -0 30 20 50 32.5 37.5ZM-5 0 -37.5 32.5 -50 20 -30 0 -50 -20 -37.5 -32.5Z"/><path class="mark-accent" d="M40 0 55 15 70 0 55 -15ZM-40 0 -55 -15 -70 0 -55 15Z"/></svg>Likhara</a>,
+          and maker of <a class="inline-link" href="https://github.com/cedmandocdoc/awesome-skills">awesome-skills</a>, an open-source toolkit for coding agents.</p>
         <div class="cta">
-          <a class="btn btn-primary" href="Resume.pdf" download="Cedrick-Mandocdoc-Resume.pdf">Grab my resume <span aria-hidden="true">↓</span></a>
-          <a class="btn" href="#contact">Say hi <span aria-hidden="true">→</span></a>
+          <a class="btn btn-primary" href="Resume.pdf" download="Cedrick-Mandocdoc-Resume.pdf"><span data-swap>Download resume</span><span aria-hidden="true">↓</span></a>
+          <a class="btn" href="#contact"><span data-swap>Say hi</span><span aria-hidden="true">→</span></a>
         </div>
-        <ul class="socials" aria-label="Elsewhere">
-          <li><a href="https://github.com/cedmandocdoc">GitHub <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.linkedin.com/in/cedrick-mandocdoc-480550107/">LinkedIn <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://likhara.com">likhara.com <span aria-hidden="true">↗</span></a></li>
+        <ul class="mono-links" aria-label="Elsewhere">
+          <li><a href="https://github.com/cedmandocdoc">GitHub ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/cedrick-mandocdoc-480550107/">LinkedIn ↗</a></li>
+          <li><a href="https://likhara.com">likhara.com ↗</a></li>
         </ul>
       </div>
 
-      <aside class="pass-wrap" aria-label="Boarding pass with quick facts">
-        <div class="pass">
-          <div class="pass-head">
-            <span class="pass-airline"><svg class="ico" aria-hidden="true"><use href="#plane"/></svg> LIKHARA AIR</span>
-            <span>BOARDING PASS</span>
-          </div>
-          <div class="pass-body">
-            <dl class="pass-field">
-              <dt>Passenger</dt>
-              <dd class="pass-name">MANDOCDOC / CEDRICK</dd>
-            </dl>
-            <div class="route">
-              <div>
-                <span class="code">PRD</span>
-                <span class="city">Product spec</span>
-              </div>
-              <div class="flightpath" aria-hidden="true">
-                <svg class="plane"><use href="#plane"/></svg>
-              </div>
-              <div class="route-to">
-                <span class="code">PROD</span>
-                <span class="city">Production</span>
-              </div>
-            </div>
-            <dl class="pass-grid">
-              <div><dt>Flight</dt><dd>AI 2026</dd></div>
-              <div><dt>Class</dt><dd>Senior</dd></div>
-              <div><dt>Gate</dt><dd>Remote</dd></div>
-              <div><dt>Seat</dt><dd>1A</dd></div>
-              <div><dt>Zone</dt><dd>UTC+8</dd></div>
-              <div><dt>Flying since</dt><dd>2017</dd></div>
-            </dl>
-            <p class="pass-status"><span class="pulse" aria-hidden="true"></span>Now boarding: new projects</p>
-          </div>
-          <div class="pass-stub">
-            <div>
-              <span class="stub-label">Full itinerary</span>
-              <a class="stub-link" href="Resume.pdf" target="_blank" rel="noopener">Resume.pdf <span aria-hidden="true">↗</span></a>
-            </div>
-            <div class="barcode" aria-hidden="true"></div>
-          </div>
+      <!-- Terminal card -->
+      <aside class="term-card" aria-label="Terminal preview">
+        <div class="term-card-bar" aria-hidden="true"><i></i><i></i><i></i><span>guest@cedrick: ~</span></div>
+        <div class="term-card-body">
+          <p class="cmd"><span class="sh">$</span> whoami</p>
+          <p class="out">cedrick · senior applied AI engineer</p>
+          <p class="cmd"><span class="sh">$</span> cat now.txt</p>
+          <p class="kv"><span>building</span><span>Paygrade's AI admin assistant</span></p>
+          <p class="kv"><span>shipping</span><span>AVMENTRYX v2.4 · SkyComms v2.3</span></p>
+          <p class="kv out"><span>open to</span><span>contract &amp; part-time · UTC+8</span></p>
+          <p class="cmd"><span class="sh">$</span> ls side-quests/</p>
+          <p class="out">galaw/  agos/  guhit/  indayog/</p>
+          <p class="cmd"><span class="sh">$</span> <span class="cursor" aria-hidden="true"></span></p>
         </div>
+        <p class="term-card-foot">Press <kbd>`</kbd> anywhere <button class="term-try" type="button" data-open-term hidden>or try it here →</button></p>
       </aside>
     </section>
 
     <!-- Numbers -->
     <section class="stats wrap" aria-label="Quick numbers">
-      <ul>
-        <li><strong>9+</strong><span>years shipping production web &amp; mobile apps</span></li>
-        <li><strong>2</strong><span>AI apps live on the App Store &amp; Google Play</span></li>
-        <li><strong>5 days</strong><span>from PRD to a working MVP for AVMENTRYX</span></li>
-        <li><strong>375+</strong><span>installs of my open-source agent toolkit</span></li>
+      <ul data-stagger>
+        <li data-reveal><strong class="stat-num" data-reel>9+</strong><span>years shipping production web &amp; mobile apps</span></li>
+        <li data-reveal><strong class="stat-num" data-reel>2</strong><span>AI apps live on the App Store &amp; Google Play</span></li>
+        <li data-reveal><strong class="stat-num" data-reel>5 days</strong><span>from PRD to a working MVP for AVMENTRYX</span></li>
+        <li data-reveal><strong class="stat-num" data-reel>375+</strong><span>installs of my open-source agent toolkit</span></li>
       </ul>
     </section>
 
-    <!-- Marquee -->
-    <div class="marquee-wrap" aria-hidden="true">
-      <div class="marquee">
-        <div class="marquee-track">
-          <span>RAG ✦ Agentic AI ✦ Speech AI ✦ React Native ✦ Expo ✦ TypeScript ✦ Supabase ✦ pgvector ✦ LLM evals ✦ Next.js ✦ Node.js ✦ Python ✦ Cloudflare ✦ Playwright ✦&nbsp;</span>
-          <span>RAG ✦ Agentic AI ✦ Speech AI ✦ React Native ✦ Expo ✦ TypeScript ✦ Supabase ✦ pgvector ✦ LLM evals ✦ Next.js ✦ Node.js ✦ Python ✦ Cloudflare ✦ Playwright ✦&nbsp;</span>
-          <span>RAG ✦ Agentic AI ✦ Speech AI ✦ React Native ✦ Expo ✦ TypeScript ✦ Supabase ✦ pgvector ✦ LLM evals ✦ Next.js ✦ Node.js ✦ Python ✦ Cloudflare ✦ Playwright ✦&nbsp;</span>
-        </div>
-      </div>
-    </div>
-
     <!-- Projects -->
     <section class="section wrap" id="projects">
-      <div class="section-head reveal">
-        <p class="kicker">01 · Projects</p>
+      <header class="section-head" data-reveal>
+        <p class="eyebrow"><span class="num">01</span> — Projects</p>
         <h2>Things I've shipped lately</h2>
         <p class="section-sub">Most of these came out of Likhara, where I'm the only engineer: specs, design, code, tests, and the app-store paperwork.</p>
-      </div>
+      </header>
 
-      <div class="projects reveal">
+      <div class="projects" data-stagger>
         <!-- SkyComms -->
-        <article class="card project" style="--c: var(--sky)">
+        <article class="project" data-reveal>
           <div class="project-head">
-            <span class="badge" aria-hidden="true">📻</span>
-            <div>
+            <img class="app-icon" src="assets/skycomms.png" alt="" width="52" height="52">
+            <div class="project-title">
               <h3>SkyComms</h3>
-              <p class="meta">AI radio trainer for student pilots · WCC Aviation</p>
+              <p class="meta">For WCC Aviation · iOS + Android</p>
             </div>
             <span class="status live">Live · v2.3</span>
           </div>
           <p class="lede">Student pilots practise radio calls out loud, and an AI plays air traffic control.</p>
-          <div class="mock seq" role="img" aria-label="Sample exchange: the pilot asks to depart, the AI tower clears them for takeoff, the pilot reads it back, and the readback is scored.">
-            <p class="msg you"><span class="who">YOU</span>Tower, RP-C2142, holding short runway 04, ready for departure.</p>
-            <p class="msg ai"><span class="who">ATC (AI)</span>RP-C2142, wind 050 at 8, runway 04, cleared for takeoff.</p>
-            <p class="msg you"><span class="who">YOU</span>Runway 04, cleared for takeoff, RP-C2142.</p>
-            <p class="mock-foot"><span>Readback ✓</span><span>Callsign ✓</span><span>Phase ✓</span></p>
+          <div class="mock seq" role="img" aria-label="Sample exchange: a pilot asks to depart, the AI tower clears them for takeoff, the pilot reads it back, and the readback is scored.">
+            <p class="bubble you"><span class="who">You</span>Tower, RP-C2142, holding short runway 04, ready for departure.</p>
+            <p class="bubble ai"><span class="who">ATC (AI)</span>RP-C2142, wind 050 at 8, runway 04, cleared for takeoff.</p>
+            <p class="bubble you"><span class="who">You</span>Runway 04, cleared for takeoff, RP-C2142.</p>
+            <p class="mock-foot">Readback ✓ · Callsign ✓ · Phase ✓</p>
           </div>
           <ul class="points">
             <li>Speech-to-text → intent → scenario-governed ATC reply → text-to-speech, built end to end</li>
@@ -196,79 +156,73 @@
             <li>Rule-based scoring plus LLM-as-judge rubrics give feedback after every session</li>
             <li>Kickoff to both app stores in 5 weeks</li>
           </ul>
-          <ul class="tags" aria-label="Tech">
-            <li>Expo</li><li>React Native</li><li>OpenAI STT · LLM · TTS</li><li>Supabase Edge Functions</li><li>Turborepo</li>
-          </ul>
-          <div class="links">
-            <a href="https://apps.apple.com/ph/app/skycomms/id6798611731">App Store <span aria-hidden="true">↗</span></a>
-            <a href="https://play.google.com/store/apps/details?id=com.likhara.skycomms">Google Play <span aria-hidden="true">↗</span></a>
-          </div>
+          <p class="built"><span>Built with</span> Expo · React Native · OpenAI STT, LLM &amp; TTS · Supabase Edge Functions · Turborepo</p>
+          <p class="links">
+            <a class="chip-link" href="https://apps.apple.com/ph/app/skycomms/id6798611731">App Store ↗</a>
+            <a class="chip-link" href="https://play.google.com/store/apps/details?id=com.likhara.skycomms">Google Play ↗</a>
+          </p>
         </article>
 
         <!-- AVMENTRYX -->
-        <article class="card project" style="--c: var(--sun)">
+        <article class="project" data-reveal>
           <div class="project-head">
-            <span class="badge" aria-hidden="true">📚</span>
-            <div>
+            <img class="app-icon" src="assets/avmentryx.png" alt="" width="52" height="52">
+            <div class="project-title">
               <h3>AVMENTRYX</h3>
-              <p class="meta">AI learning app for student pilots · WCC Aviation</p>
+              <p class="meta">For WCC Aviation · iOS + Android + Web</p>
             </div>
             <span class="status live">Live · v2.4</span>
           </div>
           <p class="lede">A pocket flight-school tutor that only answers from the school's own lessons.</p>
           <div class="mock seq" role="img" aria-label="Sample chat: a student asks the difference between Vx and Vy, and the tutor answers with a citation to a lesson.">
-            <p class="msg you"><span class="who">STUDENT</span>What's the difference between Vx and Vy?</p>
-            <p class="msg ai"><span class="who">TUTOR</span>Vx gets you the most altitude over distance, handy for clearing obstacles. Vy gets you the most altitude over time.<span class="cite">📎 Lesson: Climb performance</span></p>
+            <p class="bubble you"><span class="who">Student</span>What's the difference between Vx and Vy?</p>
+            <p class="bubble ai"><span class="who">Tutor</span>Vx gets you the most altitude over distance, handy for clearing obstacles. Vy gets you the most altitude over time.<span class="cite">↳ Lesson: Climb performance</span></p>
           </div>
           <ul class="points">
             <li>PRD to a working MVP in 5 days, and live on both stores 4 weeks after kickoff</li>
             <li>A Python pipeline turns course PDFs into typed, schema-validated content and embeddings</li>
             <li>The RAG tutor (pgvector) is grounded in published lessons and streams answers over SSE</li>
           </ul>
-          <ul class="tags" aria-label="Tech">
-            <li>Expo</li><li>TanStack Query</li><li>Supabase</li><li>pgvector</li><li>OpenAI</li><li>Python</li>
-          </ul>
-          <div class="links">
-            <a href="https://apps.apple.com/ph/app/avmentryx/id6785432788">App Store <span aria-hidden="true">↗</span></a>
-            <a href="https://play.google.com/store/apps/details?id=com.likhara.avmentryx">Google Play <span aria-hidden="true">↗</span></a>
-          </div>
+          <p class="built"><span>Built with</span> Expo · TanStack Query · Supabase · pgvector · OpenAI · Python</p>
+          <p class="links">
+            <a class="chip-link" href="https://apps.apple.com/ph/app/avmentryx/id6785432788">App Store ↗</a>
+            <a class="chip-link" href="https://play.google.com/store/apps/details?id=com.likhara.avmentryx">Google Play ↗</a>
+          </p>
         </article>
 
         <!-- DMS -->
-        <article class="card project" style="--c: var(--mint)">
+        <article class="project" data-reveal>
           <div class="project-head">
-            <span class="badge" aria-hidden="true">🗂️</span>
-            <div>
+            <span class="tile" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></span>
+            <div class="project-title">
               <h3>DMS</h3>
-              <p class="meta">AI document management · pitch prototype with Softtech PH</p>
+              <p class="meta">Pitch prototype with Softtech PH · Web</p>
             </div>
             <span class="status">Prototype</span>
           </div>
           <p class="lede">Ask questions about a company's documents and jump straight to the exact page.</p>
           <div class="mock seq" role="img" aria-label="Sample chat: someone asks about the leave carry-over policy and the answer cites page 12 of the HR handbook.">
-            <p class="msg you"><span class="who">YOU</span>How many leave days carry over?</p>
-            <p class="msg ai"><span class="who">DMS</span>Up to 5 unused days carry over to next year.<span class="cite">📄 HR-Handbook.pdf · p. 12 →</span></p>
+            <p class="bubble you"><span class="who">You</span>How many leave days carry over?</p>
+            <p class="bubble ai"><span class="who">DMS</span>Up to 5 unused days carry over to next year.<span class="cite">↳ HR-Handbook.pdf · p. 12</span></p>
           </div>
           <ul class="points">
             <li>Cited RAG chat: every citation opens the PDF, Word, or Excel viewer at the right page, section, or rows</li>
             <li>Hybrid retrieval (pgvector + Postgres full-text) runs under row-level security, so chat never surfaces a file you can't open</li>
             <li>AI auto-filing checks its folder suggestion against the real folder tree, so it never invents one</li>
           </ul>
-          <ul class="tags" aria-label="Tech">
-            <li>React</li><li>Supabase</li><li>pgvector</li><li>OpenAI</li><li>pdf.js</li><li>Cloudflare Workers</li>
-          </ul>
-          <div class="links">
-            <a href="https://dms.likhara.com">dms.likhara.com <span aria-hidden="true">↗</span></a>
-          </div>
+          <p class="built"><span>Built with</span> React · Supabase · pgvector · OpenAI · pdf.js · Cloudflare Workers</p>
+          <p class="links">
+            <a class="chip-link" href="https://dms.likhara.com">dms.likhara.com ↗</a>
+          </p>
         </article>
 
         <!-- Saho / Paygrade -->
-        <article class="card project" style="--c: var(--pink)">
+        <article class="project" data-reveal>
           <div class="project-head">
-            <span class="badge" aria-hidden="true">💸</span>
-            <div>
+            <span class="tile" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></span>
+            <div class="project-title">
               <h3>Saho → Paygrade</h3>
-              <p class="meta">Multi-company payroll &amp; HRIS</p>
+              <p class="meta">Multi-company payroll &amp; HRIS · Web</p>
             </div>
             <span class="status live">Live MVP</span>
           </div>
@@ -277,244 +231,227 @@
             <p class="plan-title">Assistant plan · dry run</p>
             <p class="step done">Read time logs for Mar 1–15</p>
             <p class="step done">Draft overtime fixes for 3 employees, checked on a copy</p>
-            <p class="step wait">Nothing changes until you click <span class="run">Run ▶</span></p>
+            <p class="step wait">Nothing changes until you click <span class="run">Run</span></p>
           </div>
           <ul class="points">
             <li>Saho turns time logs into approved payslips, bank payment files, and monthly remittance reports</li>
             <li>Its engine reproduces a hand-computed Philippine payroll to the centavo, backed by Vitest, pgTAP, and Playwright</li>
             <li>Paygrade's agent uses read-only tools and whitelisted actions, and checks every step on a copy first</li>
           </ul>
-          <ul class="tags" aria-label="Tech">
-            <li>React</li><li>TanStack Router</li><li>Zod</li><li>Supabase</li><li>OpenAI Responses API</li>
-          </ul>
-          <div class="links">
-            <a href="https://saho.likhara.com">saho.likhara.com <span aria-hidden="true">↗</span></a>
-            <a href="https://paygrade.likhara.com">Paygrade (in progress) <span aria-hidden="true">↗</span></a>
-          </div>
+          <p class="built"><span>Built with</span> React · TanStack Router &amp; Form · Zod · Supabase · OpenAI Responses API</p>
+          <p class="links">
+            <a class="chip-link" href="https://saho.likhara.com">saho.likhara.com ↗</a>
+            <a class="chip-link" href="https://paygrade.likhara.com">Paygrade (in progress) ↗</a>
+          </p>
         </article>
 
         <!-- awesome-skills -->
-        <article class="card project wide invert" style="--c: var(--grape)">
+        <article class="project wide" data-reveal>
           <div class="wide-copy">
             <div class="project-head">
-              <span class="badge" aria-hidden="true">🧰</span>
-              <div>
+              <span class="tile" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 17l6-6-6-6M12 19h8"/></svg></span>
+              <div class="project-title">
                 <h3>awesome-skills</h3>
-                <p class="meta">Open-source agent toolkit · MIT</p>
+                <p class="meta">Open source · MIT · Claude Code, Cursor, Codex</p>
               </div>
               <span class="status">375+ installs</span>
             </div>
             <p class="lede">Skills that let coding agents take a product from idea to production, and keep going after the context window resets.</p>
             <ul class="points">
-              <li>24 versioned skills and 138 reference recipes for Claude Code, Cursor, Codex, and friends</li>
+              <li>24 versioned skills and 138 reference recipes, from idea research to specs, design, builds, tests, and deployment</li>
               <li>A delivery loop plans a goal, fans out tasks to subagents, and re-plans, with task state saved on disk</li>
               <li>A reference app went from specs to production unattended, in one day</li>
             </ul>
-            <div class="links">
-              <a href="https://github.com/cedmandocdoc/awesome-skills">GitHub <span aria-hidden="true">↗</span></a>
-              <a href="https://skills.sh/cedmandocdoc/awesome-skills">skills.sh <span aria-hidden="true">↗</span></a>
-              <a href="https://sample-app.likhara.com">Sample app <span aria-hidden="true">↗</span></a>
-            </div>
+            <p class="links">
+              <a class="chip-link" href="https://github.com/cedmandocdoc/awesome-skills">GitHub ↗</a>
+              <a class="chip-link" href="https://skills.sh/cedmandocdoc/awesome-skills">skills.sh ↗</a>
+              <a class="chip-link" href="https://sample-app.likhara.com">Sample app ↗</a>
+            </p>
           </div>
-          <div class="mock shell seq" role="img" aria-label="Terminal showing the install command and the pipeline stages: idea, specs, design, build, tests, deploy, promote.">
-            <p class="sh-cmd"><span class="sh-prompt">$</span> npx skills add cedmandocdoc/awesome-skills</p>
-            <p>✓ idea research</p>
-            <p>✓ specs: PRD · FRD · TRD · UI</p>
-            <p>✓ design</p>
-            <p>✓ build: React · Expo</p>
-            <p>✓ tests</p>
-            <p>✓ deploy: Cloudflare · Supabase · EAS</p>
-            <p>✓ promote: AI-made launch video</p>
+          <div class="shell seq" role="img" aria-label="Terminal showing the install command and the stages it covers: idea, specs, design, build, tests, deploy, promote.">
+            <p class="sh-cmd"><span class="sh">$</span> npx skills add cedmandocdoc/awesome-skills</p>
+            <p><span class="sh">✓</span> idea research</p>
+            <p><span class="sh">✓</span> specs: PRD · FRD · TRD · UI</p>
+            <p><span class="sh">✓</span> design</p>
+            <p><span class="sh">✓</span> build: React · Expo</p>
+            <p><span class="sh">✓</span> tests</p>
+            <p><span class="sh">✓</span> deploy: Cloudflare · Supabase · EAS</p>
+            <p><span class="sh">✓</span> promote: AI-made launch video</p>
           </div>
         </article>
       </div>
     </section>
 
     <!-- Experience -->
-    <section class="section wrap" id="log">
-      <div class="section-head reveal">
-        <p class="kicker">02 · Experience</p>
-        <h2>Flight log</h2>
+    <section class="section wrap" id="work">
+      <header class="section-head" data-reveal>
+        <p class="eyebrow"><span class="num">02</span> — Experience</p>
+        <h2>Where I've worked</h2>
         <p class="section-sub">Nine years, six teams, and a lot of commits.</p>
-      </div>
-
-      <ol class="log reveal">
-        <li class="log-item" style="--c: var(--accent)">
-          <p class="log-when">2026 → now</p>
-          <div class="log-what">
-            <h3>Founder &amp; Principal Engineer <span class="at">@ Likhara</span></h3>
-            <p class="log-where">Philippines · Remote</p>
+      </header>
+      <ol class="rows" data-stagger>
+        <li class="row" data-reveal>
+          <p class="row-when now">2026 — now</p>
+          <div>
+            <h3>Founder &amp; Principal Engineer, Likhara</h3>
+            <p class="row-where">Philippines · Remote</p>
             <p>My own product studio. I'm the sole engineer on SkyComms, AVMENTRYX, DMS, Saho, and Paygrade, from PRD to the app stores.</p>
           </div>
         </li>
-        <li class="log-item" style="--c: var(--sky)">
-          <p class="log-when">2026 → now</p>
-          <div class="log-what">
-            <h3>Senior Software Engineer <span class="at">@ MotorOneGroup</span></h3>
-            <p class="log-where">Australia · Remote</p>
+        <li class="row" data-reveal>
+          <p class="row-when now">2026 — now</p>
+          <div>
+            <h3>Senior Software Engineer, MotorOneGroup</h3>
+            <p class="row-where">Australia · Remote</p>
             <p>Sole frontend owner of two production React Native apps: inventory management, and repair &amp; maintenance reporting. I run the whole lifecycle solo, scope that usually takes three people, with my awesome-skills workflow.</p>
           </div>
         </li>
-        <li class="log-item" style="--c: var(--mint)">
-          <p class="log-when">2024 → 2026</p>
-          <div class="log-what">
-            <h3>Senior Software Engineer <span class="at">@ Moneysmart</span></h3>
-            <p class="log-where">Singapore · Fintech</p>
+        <li class="row" data-reveal>
+          <p class="row-when">2024 — 2026</p>
+          <div>
+            <h3>Senior Software Engineer, Moneysmart</h3>
+            <p class="row-where">Singapore · Fintech</p>
             <p>Senior frontend on the Bubblegum insurance apps (web, iOS, Android): shipped v2.0, offline policy certificates, and 13 Playwright end-to-end suites across 1,400+ commits. Also moved the customer support app and its AI chat to Nuxt 3, and redesigned the SmartPoints rewards store.</p>
           </div>
         </li>
-        <li class="log-item" style="--c: var(--sun)">
-          <p class="log-when">2022 → 2024</p>
-          <div class="log-what">
-            <h3>Lead Frontend Engineer <span class="at">@ Chromedia</span></h3>
-            <p class="log-where">Cebu / Denver · Consultancy</p>
+        <li class="row" data-reveal>
+          <p class="row-when">2022 — 2024</p>
+          <div>
+            <h3>Lead Frontend Engineer, Chromedia</h3>
+            <p class="row-where">Cebu / Denver · Consultancy</p>
             <p>Led a distributed team building CruiseBound, a cruise comparison and booking platform with live transactions, as one of its top two contributors (1,300+ commits). Moved booking state to Zustand and built the translation layer on next-intl.</p>
           </div>
         </li>
-        <li class="log-item" style="--c: var(--pink)">
-          <p class="log-when">2019 → 2022</p>
-          <div class="log-what">
-            <h3>Full-Stack Web Developer <span class="at">@ Code and Theory</span></h3>
-            <p class="log-where">Manila · Agency</p>
+        <li class="row" data-reveal>
+          <p class="row-when">2019 — 2022</p>
+          <div>
+            <h3>Full-Stack Web Developer, Code and Theory</h3>
+            <p class="row-where">Manila · Agency</p>
             <p>Top committer on codeandtheory.com (2,600+ commits) and partycity.com, plus som.com and mortonsalt.com.</p>
           </div>
         </li>
-        <li class="log-item" style="--c: var(--grape)">
-          <p class="log-when">2017 → 2018</p>
-          <div class="log-what">
-            <h3>Full-Stack Web Developer <span class="at">@ ISBX</span></h3>
-            <p class="log-where">Manila</p>
+        <li class="row" data-reveal>
+          <p class="row-when">2017 — 2018</p>
+          <div>
+            <h3>Full-Stack Web Developer, ISBX</h3>
+            <p class="row-where">Manila</p>
             <p>Healthcare platform directderm.com, NestJS APIs on AWS Lambda, real-time chat for the Skywalker Foundation, and Red Bull's Co-Pilot event dashboard.</p>
           </div>
         </li>
-        <li class="log-item takeoff">
-          <p class="log-when">2012 → 2017</p>
-          <div class="log-what">
-            <h3>BS Computer Engineering <span class="at">@ Southern Luzon State University</span></h3>
-            <p class="log-where">Philippines</p>
-            <p>Where it all took off. <svg class="ico" aria-hidden="true"><use href="#plane"/></svg></p>
+        <li class="row" data-reveal>
+          <p class="row-when">2012 — 2017</p>
+          <div>
+            <h3>BS Computer Engineering, Southern Luzon State University</h3>
+            <p class="row-where">Philippines</p>
+            <p>Where it all started.</p>
           </div>
         </li>
       </ol>
     </section>
 
     <!-- Side quests -->
-    <section class="section wrap" id="side-quests">
-      <div class="section-head reveal">
-        <p class="kicker">03 · Side quests</p>
+    <section class="section wrap" id="quests">
+      <header class="section-head" data-reveal>
+        <p class="eyebrow"><span class="num">03</span> — Side quests</p>
         <h2>Tiny libraries with Filipino names</h2>
-        <p class="section-sub">Before the AI era, I spent weekends building small JavaScript libraries about motion and data flow, and <a class="squiggle" href="https://github.com/cedmandocdoc/redefining-observable">writing about Observables</a>.</p>
-      </div>
-      <ul class="quests reveal">
-        <li class="card quest" style="--c: var(--sky); --tilt: -1.2deg">
-          <h3 class="word">galaw</h3>
+        <p class="section-sub">Before the AI era I spent weekends on small JavaScript libraries about motion and data flow, and <a class="inline-link" href="https://github.com/cedmandocdoc/redefining-observable">wrote about Observables</a>. Naming things in Filipino stuck: it's where Likhara's name comes from too.</p>
+      </header>
+      <ul class="quests" data-stagger>
+        <li class="quest" data-reveal>
+          <h3 class="word">galaw<span class="accent">.</span></h3>
           <p class="gloss">n. movement, motion</p>
           <p>A JavaScript animation library, with a page of live demos.</p>
-          <p class="q-links"><a href="https://github.com/cedmandocdoc/galaw">Code ↗</a> <a href="https://cedmandocdoc.github.io/galaw-demos/">Demos ↗</a></p>
+          <p class="quest-links"><a href="https://github.com/cedmandocdoc/galaw">Code ↗</a><a href="https://cedmandocdoc.github.io/galaw-demos/">Demos ↗</a></p>
         </li>
-        <li class="card quest" style="--c: var(--mint); --tilt: 1deg">
-          <h3 class="word">agos</h3>
+        <li class="quest" data-reveal>
+          <h3 class="word">agos<span class="accent">.</span></h3>
           <p class="gloss">n. current, flow</p>
           <p>A small utility for composing how data flows through an app.</p>
-          <p class="q-links"><a href="https://github.com/cedmandocdoc/agos">Code ↗</a></p>
+          <p class="quest-links"><a href="https://github.com/cedmandocdoc/agos">Code ↗</a></p>
         </li>
-        <li class="card quest" style="--c: var(--sun); --tilt: -0.6deg">
-          <h3 class="word">guhit</h3>
+        <li class="quest" data-reveal>
+          <h3 class="word">guhit<span class="accent">.</span></h3>
           <p class="gloss">n. line, stroke</p>
           <p>A reactive library for building web user interfaces.</p>
-          <p class="q-links"><a href="https://github.com/cedmandocdoc/guhit">Code ↗</a></p>
+          <p class="quest-links"><a href="https://github.com/cedmandocdoc/guhit">Code ↗</a></p>
         </li>
-        <li class="card quest" style="--c: var(--pink); --tilt: 1.4deg">
-          <h3 class="word">indayog</h3>
+        <li class="quest" data-reveal>
+          <h3 class="word">indayog<span class="accent">.</span></h3>
           <p class="gloss">n. rhythm, sway</p>
           <p>Oscillation as a function of time, for springy animations.</p>
-          <p class="q-links"><a href="https://github.com/cedmandocdoc/indayog">Code ↗</a></p>
+          <p class="quest-links"><a href="https://github.com/cedmandocdoc/indayog">Code ↗</a></p>
         </li>
       </ul>
     </section>
 
     <!-- Toolbox -->
     <section class="section wrap" id="toolbox">
-      <div class="section-head reveal">
-        <p class="kicker">04 · Toolbox</p>
+      <header class="section-head" data-reveal>
+        <p class="eyebrow"><span class="num">04</span> — Toolbox</p>
         <h2>What I reach for</h2>
-        <p class="section-sub">The short list. The long one is on <a class="squiggle" href="Resume.pdf" target="_blank" rel="noopener">my resume</a>.</p>
-      </div>
-      <div class="tools reveal">
-        <div class="card tool-group" style="--c: var(--sky)">
-          <h3><span class="ico-box" aria-hidden="true">🧠</span>AI engineering</h3>
-          <ul class="chips">
-            <li>RAG &amp; hybrid search</li><li>pgvector</li><li>Agentic tool calling</li><li>Structured outputs</li><li>Speech: STT → TTS</li><li>Document AI &amp; OCR</li><li>Evals &amp; LLM-as-judge</li><li>Context engineering</li>
-          </ul>
+        <p class="section-sub">The short list. The long one is on <a class="inline-link" href="Resume.pdf" target="_blank" rel="noopener">my resume</a>.</p>
+      </header>
+      <div class="tools" data-stagger>
+        <div class="tool" data-reveal>
+          <h3>AI engineering</h3>
+          <ul class="chips"><li>RAG &amp; hybrid search</li><li>pgvector</li><li>Agentic tool calling</li><li>Structured outputs</li><li>Speech: STT → TTS</li><li>Document AI &amp; OCR</li><li>Evals &amp; LLM-as-judge</li><li>Context engineering</li></ul>
         </div>
-        <div class="card tool-group" style="--c: var(--sun)">
-          <h3><span class="ico-box" aria-hidden="true">📱</span>Mobile</h3>
-          <ul class="chips">
-            <li>React Native</li><li>Expo &amp; EAS</li><li>NativeWind</li><li>Reanimated</li><li>Offline-first</li><li>Sentry</li>
-          </ul>
+        <div class="tool" data-reveal>
+          <h3>Mobile</h3>
+          <ul class="chips"><li>React Native</li><li>Expo &amp; EAS</li><li>NativeWind</li><li>Reanimated</li><li>Offline-first</li><li>Sentry</li></ul>
         </div>
-        <div class="card tool-group" style="--c: var(--mint)">
-          <h3><span class="ico-box" aria-hidden="true">🖥️</span>Web</h3>
-          <ul class="chips">
-            <li>TypeScript</li><li>React</li><li>Next.js</li><li>Vue / Nuxt</li><li>TanStack</li><li>Tailwind</li><li>Zustand</li><li>GraphQL</li>
-          </ul>
+        <div class="tool" data-reveal>
+          <h3>Web</h3>
+          <ul class="chips"><li>TypeScript</li><li>React</li><li>Next.js</li><li>Vue / Nuxt</li><li>TanStack</li><li>Tailwind</li><li>Zustand</li><li>GraphQL</li></ul>
         </div>
-        <div class="card tool-group" style="--c: var(--pink)">
-          <h3><span class="ico-box" aria-hidden="true">🗄️</span>Backend &amp; data</h3>
-          <ul class="chips">
-            <li>Node.js</li><li>NestJS</li><li>Python</li><li>Supabase</li><li>PostgreSQL</li><li>Edge Functions</li><li>Stripe</li>
-          </ul>
+        <div class="tool" data-reveal>
+          <h3>Backend &amp; data</h3>
+          <ul class="chips"><li>Node.js</li><li>NestJS</li><li>Python</li><li>Supabase</li><li>PostgreSQL</li><li>Edge Functions</li><li>Stripe</li></ul>
         </div>
-        <div class="card tool-group" style="--c: var(--grape)">
-          <h3><span class="ico-box" aria-hidden="true">🚀</span>Test &amp; ship</h3>
-          <ul class="chips">
-            <li>Vitest</li><li>Playwright</li><li>pgTAP</li><li>GitHub Actions</li><li>Cloudflare Workers</li><li>Vercel</li><li>AWS</li>
-          </ul>
+        <div class="tool" data-reveal>
+          <h3>Test &amp; ship</h3>
+          <ul class="chips"><li>Vitest</li><li>Playwright</li><li>pgTAP</li><li>GitHub Actions</li><li>Cloudflare Workers</li><li>Vercel</li><li>AWS</li></ul>
         </div>
-        <div class="card tool-group" style="--c: var(--accent)">
-          <h3><span class="ico-box" aria-hidden="true">🧑‍✈️</span>Daily co-pilots</h3>
-          <ul class="chips">
-            <li>Claude Code</li><li>Cursor</li><li>Codex</li><li>GitHub Copilot</li>
-          </ul>
+        <div class="tool" data-reveal>
+          <h3>Daily drivers</h3>
+          <ul class="chips"><li>Claude Code</li><li>Cursor</li><li>Codex</li><li>GitHub Copilot</li></ul>
         </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="section wrap" id="contact">
-      <div class="contact-card reveal">
-        <svg class="contact-plane" aria-hidden="true"><use href="#plane"/></svg>
-        <p class="kicker">05 · Contact</p>
-        <h2>Got something that needs to ship?</h2>
-        <p class="contact-text">An AI feature that has to work outside the demo, a React Native app that needs an owner, or a question about awesome-skills. I'm in the Philippines (UTC+8) and happy to work Singapore and Australian hours.</p>
-        <div class="email-row">
-          <a class="email" href="mailto:cedrickmandocdoc@gmail.com">cedrickmandocdoc@gmail.com</a>
-          <button class="btn btn-small" id="copy-email" type="button" hidden>Copy</button>
-        </div>
-        <ul class="socials" aria-label="Elsewhere">
-          <li><a href="https://www.linkedin.com/in/cedrick-mandocdoc-480550107/">LinkedIn <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/cedmandocdoc">GitHub <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://likhara.com">likhara.com <span aria-hidden="true">↗</span></a></li>
-          <li><a href="Resume.pdf" target="_blank" rel="noopener">Resume (PDF) <span aria-hidden="true">↗</span></a></li>
-        </ul>
       </div>
     </section>
   </main>
 
-  <footer class="footer wrap">
-    <p>© <span id="year">2026</span> Cedrick Mandocdoc. Handmade with plain HTML, CSS, and a little JavaScript.</p>
-    <p class="hint" id="term-hint" hidden>Psst: press <kbd>`</kbd> for the terminal.</p>
-  </footer>
+  <!-- Contact + footer: inverted band -->
+  <div class="band">
+    <section class="wrap band-inner" id="contact">
+      <p class="eyebrow"><span class="num">05</span> — Contact</p>
+      <h2 class="band-title">Got something that needs to ship?</h2>
+      <p class="band-text">An AI feature that has to work outside the demo, a React Native app that needs an owner, or a question about awesome-skills. I'm in the Philippines (UTC+8) and happy to work Singapore and Australian hours.</p>
+      <div class="email-row">
+        <a class="email" href="mailto:cedrickmandocdoc@gmail.com">cedrickmandocdoc@gmail.com</a>
+        <button class="btn btn-dark" id="copy-email" type="button" hidden>Copy</button>
+      </div>
+      <ul class="mono-links" aria-label="Elsewhere">
+        <li><a href="https://www.linkedin.com/in/cedrick-mandocdoc-480550107/">LinkedIn ↗</a></li>
+        <li><a href="https://github.com/cedmandocdoc">GitHub ↗</a></li>
+        <li><a href="https://likhara.com">likhara.com ↗</a></li>
+        <li><a href="Resume.pdf" target="_blank" rel="noopener">Resume (PDF) ↗</a></li>
+      </ul>
+    </section>
+    <footer class="wrap footer">
+      <p>© <span id="year">2026</span> Cedrick Mandocdoc · Founder of Likhara, from <em>likha</em>, Filipino for “to create”</p>
+      <p id="term-hint" hidden>Psst: press <kbd>`</kbd> for the terminal</p>
+    </footer>
+  </div>
 
   <dialog class="term" id="term" aria-labelledby="term-title">
     <div class="term-bar">
-      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
       <span class="term-title" id="term-title">guest@cedrick: ~</span>
       <button class="term-close" id="term-close" type="button" aria-label="Close the terminal">×</button>
     </div>
     <div class="term-out" id="term-out" role="log" aria-live="polite"></div>
     <form class="term-in" id="term-form" autocomplete="off">
-      <label class="prompt" for="term-input">➜ ~</label>
+      <label class="term-prompt" for="term-input">$</label>
       <input id="term-input" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send">
     </form>
   </dialog>

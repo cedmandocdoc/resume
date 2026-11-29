@@ -3,57 +3,33 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
 <style>
   html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
   body {
-    background: #FFF7EC;
-    background-image: radial-gradient(rgba(29,26,35,.1) 1.4px, transparent 1.4px);
-    background-size: 26px 26px;
-    color: #1D1A23;
-    font-family: "Bricolage Grotesque", sans-serif;
-    display: grid; grid-template-columns: 1fr 400px; align-items: center; gap: 40px;
-    padding: 0 72px; box-sizing: border-box;
+    box-sizing: border-box; padding: 0 0 0 80px;
+    display: grid; grid-template-columns: 1fr 420px; align-items: stretch;
+    background: #FFFFFF; color: #0A0A0A; font-family: Archivo, sans-serif;
   }
-  .pill { display: inline-flex; align-items: center; gap: 10px; padding: 7px 16px 7px 14px; border: 2.5px solid #1D1A23; border-radius: 999px; background: #fff; font-weight: 600; font-size: 20px; }
-  .pill i { width: 12px; height: 12px; border-radius: 50%; background: #22C55E; }
-  h1 { margin: 26px 0 14px; font-size: 92px; line-height: .95; letter-spacing: -0.045em; font-weight: 800; }
-  p { margin: 0; font-size: 33px; font-weight: 600; line-height: 1.25; letter-spacing: -0.015em; }
-  .hl { white-space: nowrap; background: linear-gradient(transparent 58%, #FFC93C 58%, #FFC93C 92%, transparent 92%); }
-  .url { margin-top: 30px; font-family: "JetBrains Mono", monospace; font-size: 21px; font-weight: 600; color: #5A5463; }
-  .pass { background: #fff; border: 3px solid #1D1A23; border-radius: 26px; box-shadow: 12px 12px 0 #FF5A36; transform: rotate(4deg); overflow: hidden; font-family: "JetBrains Mono", monospace; }
-  .head { display: flex; justify-content: space-between; padding: 16px 22px; background: #FF5A36; border-bottom: 3px solid #1D1A23; font-size: 15px; font-weight: 600; letter-spacing: .14em; }
-  .body { padding: 22px; }
-  .label { font-size: 12px; letter-spacing: .14em; color: #5A5463; }
-  .name { font-size: 19px; font-weight: 600; margin-top: 4px; }
-  .route { display: flex; align-items: center; justify-content: space-between; margin: 22px 0 10px; }
-  .code { font-family: "Bricolage Grotesque", sans-serif; font-size: 54px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
-  .path { flex: 1; margin: 0 14px; border-top: 3px dashed #9A93A5; position: relative; }
-  .path svg { position: absolute; left: 50%; top: 50%; width: 32px; height: 32px; transform: translate(-50%, -50%) rotate(90deg); color: #FF5A36; }
-  .stub { display: flex; justify-content: space-between; align-items: center; padding: 16px 22px; border-top: 3px dashed #1D1A23; background: #FFEEDB; font-size: 15px; font-weight: 600; }
-  .bar { width: 130px; height: 36px; background: repeating-linear-gradient(90deg, #1D1A23 0 2px, transparent 2px 4px, #1D1A23 4px 5px, transparent 5px 8px, #1D1A23 8px 11px, transparent 11px 12px); }
+  .copy { display: flex; flex-direction: column; justify-content: center; padding-right: 56px; }
+  .eyebrow { display: flex; align-items: center; gap: 12px; margin: 0 0 30px; font: 500 17px "Geist Mono", monospace; letter-spacing: .1em; text-transform: uppercase; color: #38382F; }
+  .eyebrow i { width: 11px; height: 11px; border-radius: 50%; background: #E8420F; box-shadow: 0 0 0 5px rgba(232,66,15,.14); }
+  h1 { margin: 0 0 22px; font-size: 92px; font-weight: 700; line-height: .98; letter-spacing: -0.05em; }
+  h1 span { color: #E8420F; }
+  p { margin: 0; font-size: 31px; line-height: 1.3; letter-spacing: -0.015em; }
+  .swipe { background: linear-gradient(transparent 58%, rgba(232,66,15,.16) 58%, rgba(232,66,15,.16) 100%); }
+  .url { margin-top: 34px; padding-top: 20px; border-top: 1.5px solid #0A0A0A; font: 500 18px "Geist Mono", monospace; letter-spacing: .08em; text-transform: uppercase; color: #5E5E55; }
+  .photo { position: relative; background: #E9E9E3; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 </style>
 </head>
 <body>
-  <div>
-    <span class="pill"><i></i>Senior Applied AI Engineer</span>
-    <h1>Cedrick<br>Mandocdoc</h1>
-    <p>I build AI features into real apps, <span class="hl">and ship them.</span></p>
+  <div class="copy">
+    <div class="eyebrow"><i></i>Senior Applied AI Engineer</div>
+    <h1>Cedrick<br>Mandocdoc<span>.</span></h1>
+    <p>I build AI features into apps people use,<br><span class="swipe">and then I ship them.</span></p>
     <div class="url">cedmandocdoc.github.io/resume</div>
   </div>
-  <div class="pass">
-    <div class="head"><span>LIKHARA AIR</span><span>BOARDING PASS</span></div>
-    <div class="body">
-      <div class="label">PASSENGER</div>
-      <div class="name">MANDOCDOC / CEDRICK</div>
-      <div class="route">
-        <span class="code">PRD</span>
-        <span class="path"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg></span>
-        <span class="code">PROD</span>
-      </div>
-      <div class="label">RAG · SPEECH AI · AGENTS · REACT NATIVE</div>
-    </div>
-    <div class="stub"><span>Resume.pdf ↗</span><span class="bar"></span></div>
-  </div>
+  <div class="photo"><img src="../site/assets/cedrick.jpg" alt=""></div>
 </body>
 </html>
